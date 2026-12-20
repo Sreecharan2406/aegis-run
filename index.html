@@ -8,8 +8,8 @@
   <meta property="og:title" content="AEGIS.RUN — Autonomous AI Agent Control Plane" />
   <meta property="og:description" content="Neural mesh canvas, hover-reactive kinetic typography, floating Hover Screens, live Containment Sandbox, and Policy-as-Code Studio." />
   <meta property="og:type" content="website" />
-  <meta name="theme-color" content="#03060C" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none'%3E%3Crect width='64' height='64' rx='14' fill='%2305080F'/%3E%3Cpath d='M32 7L54 19.5V44.5L32 57L10 44.5V19.5L32 7Z' fill='%23071821' stroke='%2310B981' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='5' fill='%2334D399'/%3E%3C/svg%3E" />
+  <meta name="theme-color" content="#05040D" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none'%3E%3Crect width='64' height='64' rx='14' fill='%23070514'/%3E%3Cpath d='M32 7L54 19.5V44.5L32 57L10 44.5V19.5L32 7Z' fill='%23140D2E' stroke='%23D4AF37' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='5' fill='%23F5D061'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
@@ -17,15 +17,193 @@
   <link rel="stylesheet" href="./styles/layout.css" />
   <style>
     /* ========================================================================
-       AEGIS.RUN v2.1 — Inline Logo Boot Screen, Navbar Mark & Hero Radar Screen
-       (Self-contained inside index.html so a 1-file GitHub edit works instantly)
+       IMPERIAL ROYAL PALETTE OVERRIDES (Works even if ONLY index.html is edited)
+       ======================================================================== */
+    :root {
+      --bg-void: #05040d !important;
+      --bg-surface: #0b081a !important;
+      --bg-surface-2: #110d27 !important;
+      --bg-elevated: #171135 !important;
+      --bg-glass: rgba(12, 9, 28, 0.84) !important;
+      --bg-glass-strong: rgba(9, 7, 22, 0.95) !important;
+
+      --border-subtle: rgba(212, 175, 55, 0.16) !important;
+      --border-medium: rgba(212, 175, 55, 0.28) !important;
+      --border-strong: rgba(245, 208, 97, 0.46) !important;
+
+      --text-primary: #faf8f2 !important;
+      --text-secondary: #d6d1e6 !important;
+      --text-muted: #8b82a8 !important;
+
+      --emerald: #d4af37 !important;
+      --emerald-bright: #f5d061 !important;
+      --emerald-glow: rgba(212, 175, 55, 0.34) !important;
+      --emerald-dim: rgba(212, 175, 55, 0.15) !important;
+
+      --cyan: #9d6bff !important;
+      --cyan-bright: #c4b5fd !important;
+      --cyan-glow: rgba(157, 107, 255, 0.34) !important;
+      --cyan-dim: rgba(157, 107, 255, 0.16) !important;
+
+      --indigo: #4f46e5 !important;
+      --indigo-dim: rgba(79, 70, 229, 0.2) !important;
+
+      --live-accent: #d4af37 !important;
+      --live-accent-bright: #f5d061 !important;
+      --live-glow: rgba(212, 175, 55, 0.34) !important;
+
+      --shadow-card: 0 24px 64px -18px rgba(0, 0, 0, 0.86), 0 0 0 1px rgba(212, 175, 55, 0.16) !important;
+      --shadow-hover-screen: 0 34px 85px -15px rgba(0, 0, 0, 0.94), 0 0 0 1px rgba(212, 175, 55, 0.45), 0 0 46px -12px rgba(157, 107, 255, 0.4) !important;
+    }
+
+    body.circuit-open {
+      --live-accent: #e11d48 !important;
+      --live-accent-bright: #fb7185 !important;
+      --live-glow: rgba(225, 29, 72, 0.38) !important;
+    }
+
+    html, body {
+      background: #05040d !important;
+      color: #faf8f2 !important;
+    }
+
+    .aurora-1 {
+      background: radial-gradient(circle, #7c3aed, transparent 70%) !important;
+      opacity: 0.28 !important;
+    }
+
+    .aurora-2 {
+      background: radial-gradient(circle, #d4af37, transparent 70%) !important;
+      opacity: 0.22 !important;
+    }
+
+    .aurora-3 {
+      background: radial-gradient(circle, #2563eb, transparent 72%) !important;
+      opacity: 0.18 !important;
+    }
+
+    .grid-backdrop {
+      background-image:
+        linear-gradient(rgba(212, 175, 55, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(212, 175, 55, 0.05) 1px, transparent 1px) !important;
+    }
+
+    .navbar {
+      background: rgba(6, 4, 16, 0.8) !important;
+      border-bottom-color: rgba(212, 175, 55, 0.18) !important;
+    }
+
+    .pill-btn, .hero-badge, .kpi-card, .sandbox-toolbar, .telemetry-canvas-wrap,
+    .policy-controls, .release-table-wrap, .heatmap-box {
+      background: rgba(13, 9, 32, 0.84) !important;
+    }
+
+    .bento-card, .agent-card, .spec-drawer {
+      background: linear-gradient(160deg, rgba(20, 14, 46, 0.92), rgba(9, 6, 22, 0.96)) !important;
+    }
+
+    .bento-card::before {
+      background: radial-gradient(420px circle at var(--mx) var(--my), rgba(157, 107, 255, 0.18), transparent 62%) !important;
+    }
+
+    .bento-card::after {
+      background: radial-gradient(300px circle at var(--mx) var(--my), rgba(245, 208, 97, 0.8), transparent 68%) !important;
+    }
+
+    .bento-card:hover, .kpi-card:hover {
+      border-color: rgba(212, 175, 55, 0.45) !important;
+    }
+
+    .arch-row:hover, .arch-row.is-pinned {
+      background: linear-gradient(90deg, rgba(212, 175, 55, 0.1), rgba(124, 58, 237, 0.14) 48%, transparent) !important;
+      border-bottom-color: rgba(212, 175, 55, 0.45) !important;
+    }
+
+    .hover-screen {
+      border-color: rgba(212, 175, 55, 0.48) !important;
+    }
+
+    .hover-screen-bar, .panel-head {
+      background: rgba(20, 14, 46, 0.96) !important;
+    }
+
+    .panel-box, .bento-micro, .hs-code, .spec-metric {
+      background: #070514 !important;
+    }
+
+    .mag-btn-primary {
+      background: linear-gradient(135deg, #a67c00, #d4af37, #f5d061) !important;
+      color: #090612 !important;
+      box-shadow: 0 14px 36px -10px rgba(212, 175, 55, 0.62) !important;
+    }
+
+    .mag-btn-primary:hover {
+      box-shadow: 0 20px 44px -10px rgba(245, 208, 97, 0.72) !important;
+    }
+
+    .mag-btn-secondary {
+      background: rgba(19, 14, 42, 0.86) !important;
+      border-color: rgba(212, 175, 55, 0.28) !important;
+    }
+
+    .mag-btn-secondary:hover {
+      border-color: #f5d061 !important;
+      box-shadow: 0 14px 32px -12px rgba(157, 107, 255, 0.4) !important;
+    }
+
+    .cursor-ring {
+      border-color: rgba(245, 208, 97, 0.62) !important;
+      background: rgba(212, 175, 55, 0.05) !important;
+    }
+
+    .cursor-ring.is-hover {
+      border-color: #9d6bff !important;
+      background: rgba(157, 107, 255, 0.14) !important;
+    }
+
+    .cursor-ring.has-label {
+      background: #f5d061 !important;
+      border-color: #f5d061 !important;
+    }
+
+    .marquee-band {
+      background: rgba(11, 8, 26, 0.78) !important;
+    }
+
+    .switch input:checked + .switch-slider {
+      background: #d4af37 !important;
+      border-color: #f5d061 !important;
+    }
+
+    .switch input:checked + .switch-slider::before {
+      background: #090612 !important;
+    }
+
+    .tok-key { color: #c4b5fd !important; }
+    .tok-str { color: #f5d061 !important; }
+    .tok-num { color: #93c5fd !important; }
+    .tok-bool { color: #fb923c !important; }
+
+    .hm-cell { background: #130f29 !important; }
+    .hm-l1 { background: #2e1a59 !important; }
+    .hm-l2 { background: #6d38b8 !important; }
+    .hm-l3 { background: #c59b27 !important; }
+    .hm-l4 { background: #f5d061 !important; }
+    .hm-cell:hover { box-shadow: 0 0 12px rgba(245, 208, 97, 0.75) !important; }
+
+    .event-item { background: rgba(20, 14, 46, 0.78) !important; }
+    .policy-score-bar { background: rgba(23, 17, 53, 0.84) !important; }
+    .cmd-dialog { border-color: rgba(212, 175, 55, 0.42) !important; }
+
+    /* ========================================================================
+       AEGIS.RUN v2.2 Royal — Inline Logo Boot Screen, Navbar Mark & Hero Radar Screen
        ======================================================================== */
     .brand-mark-svg {
       width: 32px;
       height: 32px;
       flex-shrink: 0;
       display: block;
-      filter: drop-shadow(0 0 10px rgba(16, 185, 129, 0.45));
+      filter: drop-shadow(0 0 10px rgba(212, 175, 55, 0.45));
     }
 
     /* Full-Screen Cinematic Boot Logo Screen */
@@ -38,9 +216,9 @@
       align-items: center;
       justify-content: center;
       background:
-        radial-gradient(ellipse 65% 55% at 50% 42%, rgba(16, 185, 129, 0.18), transparent 65%),
-        radial-gradient(ellipse 55% 45% at 55% 58%, rgba(56, 189, 248, 0.14), transparent 65%),
-        #03060c;
+        radial-gradient(ellipse 65% 55% at 50% 42%, rgba(212, 175, 55, 0.18), transparent 65%),
+        radial-gradient(ellipse 55% 45% at 55% 58%, rgba(157, 107, 255, 0.14), transparent 65%),
+        #05040d;
       transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.6s ease, visibility 0.8s;
       overflow: hidden;
       padding: 24px;
@@ -51,8 +229,8 @@
       position: absolute;
       inset: 0;
       background-image:
-        linear-gradient(rgba(148, 163, 184, 0.05) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(148, 163, 184, 0.05) 1px, transparent 1px);
+        linear-gradient(rgba(212, 175, 55, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(212, 175, 55, 0.05) 1px, transparent 1px);
       background-size: 40px 40px;
       -webkit-mask-image: radial-gradient(circle at 50% 50%, #000 32%, transparent 82%);
       mask-image: radial-gradient(circle at 50% 50%, #000 32%, transparent 82%);
@@ -90,7 +268,7 @@
       position: absolute;
       inset: 0;
       border-radius: 50%;
-      border: 1.5px dashed rgba(56, 189, 248, 0.48);
+      border: 1.5px dashed rgba(157, 107, 255, 0.48);
       animation: aegisSpin 10s linear infinite;
     }
 
@@ -98,7 +276,7 @@
       position: absolute;
       inset: 14px;
       border-radius: 50%;
-      border: 1px solid rgba(16, 185, 129, 0.36);
+      border: 1px solid rgba(212, 175, 55, 0.36);
       animation: aegisSpin 6s linear infinite reverse;
     }
 
@@ -106,7 +284,7 @@
       width: 86px;
       height: 86px;
       display: block;
-      filter: drop-shadow(0 0 24px rgba(16, 185, 129, 0.6));
+      filter: drop-shadow(0 0 24px rgba(212, 175, 55, 0.6));
     }
 
     .boot-hex-path {
@@ -143,8 +321,8 @@
     }
 
     .boot-wordmark span {
-      color: #34d399;
-      text-shadow: 0 0 26px rgba(16, 185, 129, 0.65);
+      color: #f5d061;
+      text-shadow: 0 0 26px rgba(212, 175, 55, 0.65);
     }
 
     .boot-sub {
@@ -161,7 +339,7 @@
       height: 5px;
       border-radius: 999px;
       background: rgba(30, 41, 59, 0.9);
-      border: 1px solid rgba(148, 163, 184, 0.16);
+      border: 1px solid rgba(212, 175, 55, 0.16);
       overflow: hidden;
       margin-bottom: 12px;
     }
@@ -170,8 +348,8 @@
       height: 100%;
       width: 0%;
       border-radius: 999px;
-      background: linear-gradient(90deg, #10b981, #38bdf8, #818cf8);
-      box-shadow: 0 0 14px rgba(16, 185, 129, 0.45);
+      background: linear-gradient(90deg, #d4af37, #9d6bff, #818cf8);
+      box-shadow: 0 0 14px rgba(212, 175, 55, 0.45);
       transition: width 0.08s linear;
     }
 
@@ -182,15 +360,15 @@
       align-items: center;
       font-family: var(--font-mono, "JetBrains Mono", monospace);
       font-size: 0.7rem;
-      color: #7dd3fc;
+      color: #c4b5fd;
       margin-bottom: 22px;
     }
 
     .boot-skip-btn {
       padding: 7px 16px;
       border-radius: 999px;
-      border: 1px solid rgba(148, 163, 184, 0.28);
-      background: rgba(11, 19, 36, 0.8);
+      border: 1px solid rgba(212, 175, 55, 0.28);
+      background: rgba(19, 14, 42, 0.8);
       font-family: var(--font-mono, "JetBrains Mono", monospace);
       font-size: 0.68rem;
       letter-spacing: 0.08em;
@@ -200,8 +378,8 @@
     }
 
     .boot-skip-btn:hover {
-      border-color: #34d399;
-      color: #34d399;
+      border-color: #f5d061;
+      color: #f5d061;
       transform: translateY(-1px);
     }
 
@@ -221,16 +399,16 @@
     .hero-logo-screen {
       position: relative;
       border-radius: 20px;
-      background: linear-gradient(155deg, rgba(11, 19, 36, 0.92), rgba(4, 8, 17, 0.96));
-      border: 1px solid rgba(56, 189, 248, 0.36);
-      box-shadow: 0 30px 70px -20px rgba(0, 0, 0, 0.85), 0 0 42px -14px rgba(16, 185, 129, 0.3);
+      background: linear-gradient(155deg, rgba(19, 14, 42, 0.92), rgba(8, 6, 20, 0.96));
+      border: 1px solid rgba(157, 107, 255, 0.36);
+      box-shadow: 0 30px 70px -20px rgba(0, 0, 0, 0.85), 0 0 42px -14px rgba(212, 175, 55, 0.3);
       overflow: hidden;
       transform-style: preserve-3d;
       transition: transform 0.24s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s;
     }
 
     .hero-logo-screen:hover {
-      border-color: rgba(52, 211, 153, 0.62);
+      border-color: rgba(245, 208, 97, 0.62);
     }
 
     .hero-logo-screen-bar {
@@ -238,8 +416,8 @@
       align-items: center;
       justify-content: space-between;
       padding: 11px 16px;
-      background: rgba(15, 23, 42, 0.95);
-      border-bottom: 1px solid rgba(148, 163, 184, 0.14);
+      background: rgba(24, 18, 54, 0.95);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.14);
       font-family: var(--font-mono, "JetBrains Mono", monospace);
       font-size: 0.68rem;
       color: #cbd5e1;
@@ -281,7 +459,7 @@
       width: 82px;
       height: 82px;
       display: block;
-      filter: drop-shadow(0 0 22px rgba(16, 185, 129, 0.62));
+      filter: drop-shadow(0 0 22px rgba(212, 175, 55, 0.62));
       transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
@@ -299,7 +477,7 @@
     }
 
     .hero-logo-caption span {
-      color: var(--live-accent-bright, #34d399);
+      color: var(--live-accent-bright, #f5d061);
     }
 
     .hero-logo-meta {
@@ -319,8 +497,8 @@
     .hero-logo-chip {
       padding: 8px 6px;
       border-radius: 8px;
-      background: rgba(3, 6, 12, 0.8);
-      border: 1px solid rgba(148, 163, 184, 0.14);
+      background: rgba(5, 4, 13, 0.8);
+      border: 1px solid rgba(212, 175, 55, 0.14);
       text-align: center;
       font-family: var(--font-mono, "JetBrains Mono", monospace);
       font-size: 0.64rem;
@@ -331,7 +509,7 @@
       display: block;
       margin-top: 2px;
       font-size: 0.76rem;
-      color: #34d399;
+      color: #f5d061;
     }
 
     @media (max-width: 1024px) {
@@ -356,17 +534,17 @@
         <svg class="boot-hex-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
           <defs>
             <linearGradient id="bootGrad" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stop-color="#10B981"/>
-              <stop offset="100%" stop-color="#38BDF8"/>
+              <stop offset="0%" stop-color="#D4AF37"/>
+              <stop offset="100%" stop-color="#9D6BFF"/>
             </linearGradient>
           </defs>
-          <path class="boot-hex-path" d="M32 5L56 18.5V45.5L32 59L8 45.5V18.5L32 5Z" fill="#071821" stroke="url(#bootGrad)" stroke-width="2.6"/>
-          <path d="M32 15L46 23V41L32 49L18 41V23L32 15Z" fill="none" stroke="#10B981" stroke-opacity="0.5" stroke-width="1.4"/>
-          <circle class="boot-core-dot" cx="32" cy="32" r="5.5" fill="#34D399"/>
+          <path class="boot-hex-path" d="M32 5L56 18.5V45.5L32 59L8 45.5V18.5L32 5Z" fill="#140D2E" stroke="url(#bootGrad)" stroke-width="2.6"/>
+          <path d="M32 15L46 23V41L32 49L18 41V23L32 15Z" fill="none" stroke="#D4AF37" stroke-opacity="0.5" stroke-width="1.4"/>
+          <circle class="boot-core-dot" cx="32" cy="32" r="5.5" fill="#F5D061"/>
         </svg>
       </div>
       <div class="boot-wordmark">AEGIS<span>.RUN</span></div>
-      <div class="boot-sub">Autonomous AI Containment Control Plane // v2.1</div>
+      <div class="boot-sub">Autonomous AI Containment Control Plane // v2.2</div>
       <div class="boot-bar-wrap">
         <div class="boot-bar-fill" id="bootBarFill"></div>
       </div>
@@ -397,7 +575,7 @@
   <!-- Global Circuit Breaker Alert Banner -->
   <div class="breaker-banner" role="alert">
     <span>GLOBAL CIRCUIT BREAKER OPEN — ALL AUTONOMOUS AGENT WORKLOADS ATOMICALLY HALTED</span>
-    <button class="mini-btn ok" id="bannerResetBtn" style="background:#03060c;color:#34d399;border-color:#34d399;">AUTHORIZE FLEET RESET</button>
+    <button class="mini-btn ok" id="bannerResetBtn" style="background:#05040d;color:#f5d061;border-color:#f5d061;">AUTHORIZE FLEET RESET</button>
   </div>
 
   <!-- Glassmorphic Sticky Navbar -->
@@ -407,14 +585,14 @@
         <svg class="brand-mark-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
           <defs>
             <linearGradient id="navMarkGrad" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stop-color="#10B981"/>
-              <stop offset="100%" stop-color="#38BDF8"/>
+              <stop offset="0%" stop-color="#D4AF37"/>
+              <stop offset="100%" stop-color="#9D6BFF"/>
             </linearGradient>
           </defs>
-          <rect width="64" height="64" rx="14" fill="#05080F"/>
-          <path d="M32 7L54 19.5V44.5L32 57L10 44.5V19.5L32 7Z" fill="#071821" stroke="url(#navMarkGrad)" stroke-width="3"/>
-          <path d="M32 17L45 24.5V39.5L32 47L19 39.5V24.5L32 17Z" fill="none" stroke="#10B981" stroke-opacity="0.55" stroke-width="1.5"/>
-          <circle cx="32" cy="32" r="5" fill="#34D399"/>
+          <rect width="64" height="64" rx="14" fill="#070514"/>
+          <path d="M32 7L54 19.5V44.5L32 57L10 44.5V19.5L32 7Z" fill="#140D2E" stroke="url(#navMarkGrad)" stroke-width="3"/>
+          <path d="M32 17L45 24.5V39.5L32 47L19 39.5V24.5L32 17Z" fill="none" stroke="#D4AF37" stroke-opacity="0.55" stroke-width="1.5"/>
+          <circle cx="32" cy="32" r="5" fill="#F5D061"/>
         </svg>
         AEGIS<span>.RUN</span>
       </a>
@@ -443,7 +621,7 @@
         <div class="hero-top-row">
           <div class="hero-badge">
             <span class="pulse-dot"></span>
-            <span>L7 RUNTIME CONTROL PLANE &nbsp;//&nbsp; V2.1 KINETIC ULTRA</span>
+            <span>L7 RUNTIME CONTROL PLANE &nbsp;//&nbsp; V2.2 ROYAL IMPERIAL</span>
           </div>
           <span class="hero-hint">TIP: SWEEP CURSOR OVER HEADLINE LETTERS &amp; ARCHITECTURE ROWS</span>
         </div>
@@ -487,7 +665,7 @@
                 <span class="hs-dots">
                   <i style="background:#ef4444"></i>
                   <i style="background:#f59e0b"></i>
-                  <i style="background:#10b981"></i>
+                  <i style="background:#d4af37"></i>
                 </span>
                 <span>aegis://identity-shield-mesh</span>
               </span>
@@ -498,34 +676,34 @@
                 <svg class="hero-radar-svg" viewBox="0 0 210 210" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                   <defs>
                     <linearGradient id="radarCone" x1="105" y1="105" x2="178" y2="42" gradientUnits="userSpaceOnUse">
-                      <stop offset="0%" stop-color="#10B981" stop-opacity="0.38"/>
-                      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+                      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.38"/>
+                      <stop offset="100%" stop-color="#9D6BFF" stop-opacity="0"/>
                     </linearGradient>
                   </defs>
-                  <circle cx="105" cy="105" r="96" stroke="#1E293B" stroke-width="1.2"/>
-                  <circle cx="105" cy="105" r="68" stroke="#1E293B" stroke-dasharray="4 4" stroke-width="1"/>
-                  <circle cx="105" cy="105" r="42" stroke="#1E293B" stroke-width="1"/>
-                  <line x1="9" y1="105" x2="201" y2="105" stroke="#1E293B" stroke-width="0.9"/>
-                  <line x1="105" y1="9" x2="105" y2="201" stroke="#1E293B" stroke-width="0.9"/>
+                  <circle cx="105" cy="105" r="96" stroke="#2D2354" stroke-width="1.2"/>
+                  <circle cx="105" cy="105" r="68" stroke="#2D2354" stroke-dasharray="4 4" stroke-width="1"/>
+                  <circle cx="105" cy="105" r="42" stroke="#2D2354" stroke-width="1"/>
+                  <line x1="9" y1="105" x2="201" y2="105" stroke="#2D2354" stroke-width="0.9"/>
+                  <line x1="105" y1="9" x2="105" y2="201" stroke="#2D2354" stroke-width="0.9"/>
                   <g class="radar-sweep">
                     <path d="M105 105 L105 9 A96 96 0 0 1 188 57 Z" fill="url(#radarCone)"/>
-                    <line x1="105" y1="105" x2="105" y2="9" stroke="#10B981" stroke-width="1.6"/>
+                    <line x1="105" y1="105" x2="105" y2="9" stroke="#D4AF37" stroke-width="1.6"/>
                   </g>
-                  <circle cx="52" cy="64" r="4" fill="#10B981"/>
-                  <circle cx="164" cy="72" r="4" fill="#38BDF8"/>
-                  <circle cx="148" cy="156" r="4" fill="#10B981"/>
+                  <circle cx="52" cy="64" r="4" fill="#D4AF37"/>
+                  <circle cx="164" cy="72" r="4" fill="#9D6BFF"/>
+                  <circle cx="148" cy="156" r="4" fill="#D4AF37"/>
                   <circle cx="58" cy="146" r="4" fill="#F59E0B"/>
                 </svg>
                 <svg class="hero-center-emblem" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="AEGIS.RUN Emblem">
                   <defs>
                     <linearGradient id="heroHexGrad" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
-                      <stop offset="0%" stop-color="#10B981"/>
-                      <stop offset="100%" stop-color="#38BDF8"/>
+                      <stop offset="0%" stop-color="#D4AF37"/>
+                      <stop offset="100%" stop-color="#9D6BFF"/>
                     </linearGradient>
                   </defs>
-                  <path d="M32 4L57 18V46L32 60L7 46V18L32 4Z" fill="#071821" stroke="url(#heroHexGrad)" stroke-width="2.6"/>
-                  <path d="M32 14L47 22.5V41.5L32 50L17 41.5V22.5L32 14Z" fill="none" stroke="#10B981" stroke-opacity="0.6" stroke-width="1.4"/>
-                  <circle cx="32" cy="32" r="5.5" fill="#34D399"/>
+                  <path d="M32 4L57 18V46L32 60L7 46V18L32 4Z" fill="#140D2E" stroke="url(#heroHexGrad)" stroke-width="2.6"/>
+                  <path d="M32 14L47 22.5V41.5L32 50L17 41.5V22.5L32 14Z" fill="none" stroke="#D4AF37" stroke-opacity="0.6" stroke-width="1.4"/>
+                  <circle cx="32" cy="32" r="5.5" fill="#F5D061"/>
                 </svg>
               </div>
               <div class="hero-logo-caption">AEGIS<span>.RUN</span></div>
@@ -605,7 +783,7 @@
             <h3>ML-KEM-768 Handshake Floor</h3>
             <p>Automatic anomaly isolation whenever an agent peer attempts a downgrade to weak TLS ciphers.</p>
             <div class="bento-micro">
-              <div class="pqc-ring-mini"><span style="font-size:0.62rem;color:#34d399">PQC</span></div>
+              <div class="pqc-ring-mini"><span style="font-size:0.62rem;color:#f5d061">PQC</span></div>
               <span>FIPS-203 Attestation Active</span>
             </div>
           </article>
@@ -652,7 +830,7 @@
           <span class="hs-dots">
             <i style="background:#ef4444"></i>
             <i style="background:#f59e0b"></i>
-            <i style="background:#10b981"></i>
+            <i style="background:#d4af37"></i>
           </span>
           <span id="hoverScreenTitle">PREVIEW</span>
         </span>
@@ -746,8 +924,8 @@
               </div>
               <div class="score-ring-wrap">
                 <svg width="58" height="58" viewBox="0 0 58 58">
-                  <circle cx="29" cy="29" r="24" fill="none" stroke="#1e293b" stroke-width="5"></circle>
-                  <circle id="policyScoreCircle" cx="29" cy="29" r="24" fill="none" stroke="#10b981" stroke-width="5" stroke-linecap="round"></circle>
+                  <circle cx="29" cy="29" r="24" fill="none" stroke="#2D2354" stroke-width="5"></circle>
+                  <circle id="policyScoreCircle" cx="29" cy="29" r="24" fill="none" stroke="#d4af37" stroke-width="5" stroke-linecap="round"></circle>
                 </svg>
                 <div class="score-ring-val" id="policyScoreVal">100%</div>
               </div>
@@ -847,7 +1025,7 @@
           <div class="heatmap-grid" id="heatmapGrid"></div>
           <div class="hm-legend">
             <span>Less</span>
-            <i style="background:#0f172a"></i>
+            <i style="background:#130f29"></i>
             <i class="hm-l1"></i>
             <i class="hm-l2"></i>
             <i class="hm-l3"></i>
@@ -871,7 +1049,7 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <span>AEGIS.RUN // v2.1 Kinetic Ultra Edge Control Plane</span>
+      <span>AEGIS.RUN // v2.2 Royal Imperial Edge Control Plane</span>
       <span>MIT License &nbsp;&middot;&nbsp; Engineered &amp; Maintained by @Sreecharan2406</span>
     </div>
   </footer>
