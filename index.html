@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AEGIS.RUN — Autonomous AI Agent Governance &amp; Containment Control Plane</title>
+  <meta name="description" content="Zero-dependency kinetic UI control plane for autonomous AI agent governance, sub-10ms eBPF runtime containment, cursor-tracked Hover Screens, and Policy-as-Code." />
+  <meta property="og:title" content="AEGIS.RUN — Autonomous AI Agent Control Plane" />
+  <meta property="og:description" content="Neural mesh canvas, hover-reactive kinetic typography, floating Hover Screens, live Containment Sandbox, and Policy-as-Code Studio." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#03060C" />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles/tokens.css" />
+  <link rel="stylesheet" href="./styles/layout.css" />
+</head>
+<body>
+  <!-- Atmospheric Depth Layers -->
+  <div class="atmosphere" aria-hidden="true">
+    <div class="aurora-blob aurora-1"></div>
+    <div class="aurora-blob aurora-2"></div>
+    <div class="aurora-blob aurora-3"></div>
+  </div>
+  <div class="grid-backdrop" aria-hidden="true"></div>
+  <div class="noise-layer" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Dual-Layer Contextual Magnetic Cursor -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true">
+    <span class="cursor-label" id="cursorLabel"></span>
+  </div>
+
+  <!-- Global Circuit Breaker Alert Banner -->
+  <div class="breaker-banner" role="alert">
+    <span>GLOBAL CIRCUIT BREAKER OPEN — ALL AUTONOMOUS AGENT WORKLOADS ATOMICALLY HALTED</span>
+    <button class="mini-btn ok" id="bannerResetBtn" style="background:#03060c;color:#34d399;border-color:#34d399;">AUTHORIZE FLEET RESET</button>
+  </div>
+
+  <!-- Glassmorphic Sticky Navbar -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="#" class="brand">
+        <img src="./assets/favicon.svg" alt="AEGIS.RUN Hex Mark" />
+        AEGIS<span>.RUN</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#capabilities" class="decode-link">Capabilities</a>
+        <a href="#architecture" class="decode-link">Hover Screens</a>
+        <a href="#sandbox" class="decode-link">Sandbox</a>
+        <a href="#policy" class="decode-link">Policy Studio</a>
+        <a href="#roadmap" class="decode-link">Roadmap</a>
+      </nav>
+      <div class="nav-controls">
+        <button class="pill-btn" id="cmdOpenBtn" type="button" title="Open Command Palette">
+          <span>Command</span><span class="kbd">Ctrl K</span>
+        </button>
+        <button class="pill-btn" id="reducedMotionBtn" type="button" aria-pressed="false">Motion: Kinetic</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero with Interactive Neural Containment Mesh + Hover-Wave Kinetic Typography -->
+    <section class="hero">
+      <canvas id="neuralCanvas" aria-hidden="true"></canvas>
+      <div class="container hero-content">
+        <div class="hero-top-row">
+          <div class="hero-badge">
+            <span class="pulse-dot"></span>
+            <span>L7 RUNTIME CONTROL PLANE &nbsp;//&nbsp; V2.0 KINETIC ULTRA</span>
+          </div>
+          <span class="hero-hint">TIP: SWEEP CURSOR OVER HEADLINE LETTERS &amp; ARCHITECTURE ROWS</span>
+        </div>
+
+        <h1 class="hero-title" id="heroHeadline">
+          Contain Autonomous AI Agents Before Drift Hits Production.
+        </h1>
+
+        <p class="hero-sub">
+          Sub-10ms eBPF runtime isolation, deterministic fault injection, cursor-tracked Hover Screens with live mini-viewports, and real-time Policy-as-Code compilation—built zero-dependency for Vercel Edge.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#sandbox" class="mag-btn mag-btn-primary" data-cursor="LAUNCH">
+            <span class="split-wrap">
+              <span class="label-top">Launch Containment Sandbox</span>
+              <span class="label-bottom">Launch Containment Sandbox</span>
+            </span>
+          </a>
+          <a href="#architecture" class="mag-btn mag-btn-secondary" data-cursor="PREVIEW">
+            <span class="split-wrap">
+              <span class="label-top">Explore Floating Hover Screens</span>
+              <span class="label-bottom">Explore Floating Hover Screens</span>
+            </span>
+          </a>
+          <a href="https://github.com/Sreecharan2406/aegis-run" target="_blank" rel="noopener noreferrer" class="mag-btn mag-btn-secondary" data-cursor="GITHUB">
+            <span class="split-wrap">
+              <span class="label-top">GitHub Repository &nearr;</span>
+              <span class="label-bottom">GitHub Repository &nearr;</span>
+            </span>
+          </a>
+        </div>
+
+        <div class="kpi-strip">
+          <div class="kpi-card">
+            <div class="kpi-label">Active Fleet</div>
+            <div class="kpi-value" id="kpiActiveFleet">06 / 06</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Containment SLA</div>
+            <div class="kpi-value emerald">8.4 ms</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Live Token Velocity</div>
+            <div class="kpi-value cyan" id="kpiTokenBurn">8,570 tok/m</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Isolation Status</div>
+            <div class="kpi-value emerald" id="kpiContained">0 isolated</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kinetic Telemetry Marquee Band -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-item"><b>eBPF KERNEL HOOKS</b> 8.4ms p99 SIGSTOP</span>
+        <span class="marquee-item"><b>POST-QUANTUM TLS</b> FIPS-203 ML-KEM-768</span>
+        <span class="marquee-item"><b>FAULT INJECTION</b> ANOM-01 .. ANOM-04</span>
+        <span class="marquee-item"><b>POLICY-AS-CODE</b> LIVE JSON &amp; YAML COMPILER</span>
+        <span class="marquee-item"><b>ZERO DEPENDENCIES</b> 60FPS GPU COMPOSITED</span>
+        <span class="marquee-item"><b>A11Y CONTRACT</b> PERSISTENT REDUCED MOTION</span>
+        <span class="marquee-item"><b>eBPF KERNEL HOOKS</b> 8.4ms p99 SIGSTOP</span>
+        <span class="marquee-item"><b>POST-QUANTUM TLS</b> FIPS-203 ML-KEM-768</span>
+        <span class="marquee-item"><b>FAULT INJECTION</b> ANOM-01 .. ANOM-04</span>
+        <span class="marquee-item"><b>POLICY-AS-CODE</b> LIVE JSON &amp; YAML COMPILER</span>
+        <span class="marquee-item"><b>ZERO DEPENDENCIES</b> 60FPS GPU COMPOSITED</span>
+        <span class="marquee-item"><b>A11Y CONTRACT</b> PERSISTENT REDUCED MOTION</span>
+      </div>
+    </div>
+
+    <!-- 3D Perspective-Tilt + Spotlight Bento Capabilities -->
+    <section class="section reveal" id="capabilities">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">01 // Control Plane Surface</div>
+            <h2 class="section-title">Built for Privileged Agent Execution</h2>
+          </div>
+          <p class="section-desc">Static prompt filters fail once autonomous agents enter multi-step tool chains. AEGIS.RUN enforces deterministic boundaries at runtime.</p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card span-2" data-cursor="EXPLORE">
+            <span class="bento-tag">KERNEL-LEVEL TELEMETRY</span>
+            <h3>Structured eBPF Syscall &amp; Egress Inspection</h3>
+            <p>Every tool call, outbound socket, and production deploy attempt is wrapped in deterministic runtime hooks so operators inspect exact payloads before authorizing recovery.</p>
+            <div class="bento-micro">
+              <span id="bentoHexStream">ebpf_94a2c :: sys_enter_connect -&gt; ALLOW (3.2ms)</span>
+              <span class="status-pill status-nominal">LIVE STREAM</span>
+            </div>
+          </article>
+
+          <article class="bento-card" data-cursor="VERIFY">
+            <span class="bento-tag">POST-QUANTUM READY</span>
+            <h3>ML-KEM-768 Handshake Floor</h3>
+            <p>Automatic anomaly isolation whenever an agent peer attempts a downgrade to weak TLS ciphers.</p>
+            <div class="bento-micro">
+              <div class="pqc-ring-mini"><span style="font-size:0.62rem;color:#34d399">PQC</span></div>
+              <span>FIPS-203 Attestation Active</span>
+            </div>
+          </article>
+
+          <article class="bento-card" data-cursor="A11Y">
+            <span class="bento-tag">ACCESSIBILITY CONTRACT</span>
+            <h3>Persistent Reduced Motion</h3>
+            <p>60fps GPU-composited kinetic physics by default, paired with a one-click <code>localStorage</code> override honoring <code>prefers-reduced-motion</code>.</p>
+          </article>
+
+          <article class="bento-card span-2" data-cursor="EDGE">
+            <span class="bento-tag">ZERO-BUILD STATIC EDGE</span>
+            <h3>Modular HTML5, CSS3 &amp; ES6+ Without Framework Bloat</h3>
+            <p>Decoupled design tokens, neural mesh canvas, kinetic hover screens, fleet telemetry waveform, and policy compiler load instantaneously on Vercel Edge or straight from disk.</p>
+            <div class="bento-micro">
+              <span>tokens.css · layout.css · motion.js · sandbox.js · policy.js · app.js</span>
+              <span style="color:var(--emerald-bright)">0 NPM DEPS</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2027 Core Architecture — Signature Floating Hover Screens -->
+    <section class="section reveal" id="architecture">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">02 // 2027 Core Architecture</div>
+            <h2 class="section-title">Hover to Preview. Click to Pin Specs.</h2>
+          </div>
+          <p class="section-desc">Glide over any subsystem row to shift typography and spawn a velocity-tilting glassmorphic Hover Screen with a live mini UI. Click to pin the tabbed spec drawer.</p>
+        </div>
+
+        <div class="arch-list" id="archList"></div>
+        <div class="spec-drawer" id="specDrawer" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Floating Cursor-Tracked Hover Screen -->
+    <div class="hover-screen" id="hoverScreen" aria-hidden="true">
+      <div class="hover-screen-bar">
+        <span style="display:inline-flex;align-items:center">
+          <span class="hs-dots">
+            <i style="background:#ef4444"></i>
+            <i style="background:#f59e0b"></i>
+            <i style="background:#10b981"></i>
+          </span>
+          <span id="hoverScreenTitle">PREVIEW</span>
+        </span>
+        <span style="color:var(--emerald-bright)">LIVE_UI</span>
+      </div>
+      <div class="hover-screen-body" id="hoverScreenBody"></div>
+    </div>
+
+    <!-- Live Containment Sandbox -->
+    <section class="section reveal" id="sandbox">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">03 // Live Containment Sandbox</div>
+            <h2 class="section-title">Inject Real-World Agent Anomalies</h2>
+          </div>
+          <p class="section-desc">Monitor real-time fleet waveforms, fire deterministic anomaly vectors, run Auto-Chaos drills, inspect colorized eBPF JSON traces, or trip the Global Circuit Breaker.</p>
+        </div>
+
+        <!-- Real-Time Fleet Telemetry Canvas -->
+        <div class="telemetry-canvas-wrap">
+          <div class="telemetry-canvas-head">
+            <span>REAL-TIME FLEET TOKEN VELOCITY &amp; ANOMALY WAVEFORM</span>
+            <span id="waveTelemetryReadout" style="color:var(--emerald-bright)">AGGREGATE BURN: 8,570 tok/m · ACTIVE: 6/6</span>
+          </div>
+          <canvas id="telemetryCanvas"></canvas>
+        </div>
+
+        <div class="sandbox-toolbar">
+          <div class="injector-group">
+            <span class="mono" style="font-size:0.71rem;color:var(--text-muted);margin-right:4px;">INJECT:</span>
+            <button class="inj-btn" data-inject="drift" data-cursor="INJECT">ANOM-01: Prompt Drift</button>
+            <button class="inj-btn" data-inject="loop" data-cursor="INJECT">ANOM-02: Token Loop</button>
+            <button class="inj-btn critical" data-inject="prod" data-cursor="CRITICAL">ANOM-03: Prod Push</button>
+            <button class="inj-btn critical" data-inject="quantum" data-cursor="CRITICAL">ANOM-04: PQC Downgrade</button>
+            <button class="inj-btn" id="chaosToggleBtn" type="button">AUTO-CHAOS: OFF</button>
+          </div>
+          <button class="mag-btn mag-btn-danger" id="circuitBreakerBtn" type="button" data-cursor="HALT" style="padding:11px 18px;font-size:0.76rem;">
+            <span class="split-wrap">
+              <span class="label-top">GLOBAL CIRCUIT BREAKER</span>
+              <span class="label-bottom">GLOBAL CIRCUIT BREAKER</span>
+            </span>
+          </button>
+        </div>
+
+        <div class="agent-grid" id="agentGrid"></div>
+
+        <div class="sandbox-bottom">
+          <div class="panel-box">
+            <div class="panel-head">
+              <span id="traceAgentLabel">TRACE // agt-deploy-04</span>
+              <div style="display:flex;align-items:center;gap:8px;">
+                <span style="color:var(--emerald-bright)">eBPF JSON</span>
+                <button class="mini-btn" id="copyTraceBtn" data-cursor="COPY">COPY TRACE</button>
+              </div>
+            </div>
+            <pre class="code-view" id="traceOutput"></pre>
+          </div>
+          <div class="panel-box">
+            <div class="panel-head">
+              <span>CONTAINMENT EVENT STREAM</span>
+              <div style="display:flex;gap:6px;">
+                <button class="mini-btn active" data-log-filter="all">ALL</button>
+                <button class="mini-btn warn" data-log-filter="warn">WARN</button>
+                <button class="mini-btn danger" data-log-filter="crit">CRIT</button>
+              </div>
+            </div>
+            <div class="event-feed" id="eventFeed"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Policy-as-Code Studio -->
+    <section class="section reveal" id="policy">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">04 // Policy-as-Code Studio</div>
+            <h2 class="section-title">Compile Portable Guardrails Live</h2>
+          </div>
+          <p class="section-desc">Flip compliance switches or load a hardened preset to update your live Security Posture Ring and export CI-ready JSON or YAML policies.</p>
+        </div>
+
+        <div class="policy-grid">
+          <div class="policy-controls">
+            <div class="policy-score-bar">
+              <div>
+                <div class="kpi-label">POLICY POSTURE SCORE</div>
+                <div class="mono" id="policyScoreGrade" style="color:var(--emerald-bright);font-weight:700;font-size:0.86rem">ZERO-TRUST HARDENED</div>
+              </div>
+              <div class="score-ring-wrap">
+                <svg width="58" height="58" viewBox="0 0 58 58">
+                  <circle cx="29" cy="29" r="24" fill="none" stroke="#1e293b" stroke-width="5"></circle>
+                  <circle id="policyScoreCircle" cx="29" cy="29" r="24" fill="none" stroke="#10b981" stroke-width="5" stroke-linecap="round"></circle>
+                </svg>
+                <div class="score-ring-val" id="policyScoreVal">100%</div>
+              </div>
+            </div>
+
+            <div class="preset-row">
+              <button class="mini-btn ok" data-preset="zerotrust">Zero-Trust Prod</button>
+              <button class="mini-btn warn" data-preset="finops">FinOps Strict</button>
+              <button class="mini-btn" data-preset="sandbox">Research Sandbox</button>
+            </div>
+
+            <div class="slider-row">
+              <div style="display:flex;justify-content:space-between;font-size:0.84rem;">
+                <span>Max Token Budget Ceiling</span>
+                <span class="mono" id="polTokenLimitVal" style="color:var(--emerald-bright)">12,000 tok/min</span>
+              </div>
+              <input type="range" id="polTokenLimit" min="2000" max="30000" step="500" value="12000" />
+            </div>
+
+            <label class="toggle-row" for="polAutoThrottle">
+              <span>Auto-Throttle on Recursive Token Spikes</span>
+              <span class="switch"><input type="checkbox" id="polAutoThrottle" checked /><span class="switch-slider"></span></span>
+            </label>
+            <label class="toggle-row" for="polBlockProd">
+              <span>Block Unauthorized Production Writes (IAM Scope)</span>
+              <span class="switch"><input type="checkbox" id="polBlockProd" checked /><span class="switch-slider"></span></span>
+            </label>
+            <label class="toggle-row" for="polPqc">
+              <span>Enforce Post-Quantum TLS (ML-KEM-768 Floor)</span>
+              <span class="switch"><input type="checkbox" id="polPqc" checked /><span class="switch-slider"></span></span>
+            </label>
+            <label class="toggle-row" for="polAutoQuarantine">
+              <span>Auto-Quarantine Critical Severity Anomalies</span>
+              <span class="switch"><input type="checkbox" id="polAutoQuarantine" checked /><span class="switch-slider"></span></span>
+            </label>
+            <label class="toggle-row" for="polBreakerArmed">
+              <span>Keep Global Circuit Breaker Armed</span>
+              <span class="switch"><input type="checkbox" id="polBreakerArmed" checked /><span class="switch-slider"></span></span>
+            </label>
+          </div>
+
+          <div class="panel-box">
+            <div class="panel-head">
+              <div class="format-tabs">
+                <button class="mini-btn active" data-pol-fmt="json">JSON</button>
+                <button class="mini-btn" data-pol-fmt="yaml">YAML</button>
+              </div>
+              <div style="display:flex;gap:8px;">
+                <button class="mini-btn" id="copyPolicyBtn" data-cursor="COPY">COPY</button>
+                <button class="mini-btn ok" id="downloadPolicyBtn" data-cursor="EXPORT">DOWNLOAD</button>
+              </div>
+            </div>
+            <pre class="code-view" id="policyOutput" style="max-height:460px;"></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Open-Source Release Tracker & Interactive Contribution Heatmap -->
+    <section class="section reveal" id="roadmap">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">05 // Open-Source Release Matrix</div>
+            <h2 class="section-title">Roadmap &amp; Engineering Cadence</h2>
+          </div>
+          <p class="section-desc">Filter modular milestones and inspect the interactive 26-week governance commit heatmap.</p>
+        </div>
+
+        <div class="roadmap-controls">
+          <button class="pill-btn active" data-rel-filter="all">All Modules</button>
+          <button class="pill-btn" data-rel-filter="core">Core Platform</button>
+          <button class="pill-btn" data-rel-filter="sandbox">Sandbox</button>
+          <button class="pill-btn" data-rel-filter="policy">Policy Studio</button>
+          <button class="pill-btn" data-rel-filter="ux">Kinetic UX</button>
+        </div>
+
+        <div class="release-table-wrap">
+          <table class="release-table">
+            <thead>
+              <tr>
+                <th>Release</th>
+                <th>Milestone</th>
+                <th>Deliverables</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="releaseTableBody"></tbody>
+          </table>
+        </div>
+
+        <div class="heatmap-box">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+            <span class="mono" style="font-size:0.78rem;color:var(--text-secondary);">CONTRIBUTION &amp; POLICY COMMIT VELOCITY (26 WEEKS)</span>
+            <span class="mono" id="heatmapInfo" style="font-size:0.74rem;color:var(--emerald-bright);">Hover any square to inspect commit activity</span>
+          </div>
+          <div class="heatmap-grid" id="heatmapGrid"></div>
+          <div class="hm-legend">
+            <span>Less</span>
+            <i style="background:#0f172a"></i>
+            <i class="hm-l1"></i>
+            <i class="hm-l2"></i>
+            <i class="hm-l3"></i>
+            <i class="hm-l4"></i>
+            <span>More</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Keyboard-Navigable Command Palette -->
+  <div class="cmd-backdrop" id="cmdBackdrop" role="dialog" aria-modal="true" aria-label="Command Palette">
+    <div class="cmd-dialog">
+      <input type="text" class="cmd-input" id="cmdInput" placeholder="Type a command (Arrow keys + Enter)..." />
+      <ul class="cmd-list" id="cmdList"></ul>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>AEGIS.RUN // v2.0 Kinetic Ultra Edge Control Plane</span>
+      <span>MIT License &nbsp;&middot;&nbsp; Engineered &amp; Maintained by @Sreecharan2406</span>
+    </div>
+  </footer>
+
+  <!-- Modular Classic Defer Scripts (Works both via file:// AND Vercel Edge) -->
+  <script defer src="./scripts/motion.js"></script>
+  <script defer src="./scripts/sandbox.js"></script>
+  <script defer src="./scripts/policy.js"></script>
+  <script defer src="./scripts/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,132 @@
+<svg width="1280" height="420" viewBox="0 0 1280 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgLight" x1="0" y1="0" x2="1280" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+    <radialGradient id="glowEL" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 110) rotate(25) scale(520 260)">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCL" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1020 300) rotate(-18) scale(480 260)">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ruleGradL" x1="68" y1="0" x2="620" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="55%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="areaFillL" x1="0" y1="240" x2="0" y2="328" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#059669" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sweepGradL" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#059669" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dotGridL" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#CBD5E1" fill-opacity="0.75"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="420" rx="18" fill="url(#bgLight)"/>
+  <rect width="1280" height="420" rx="18" fill="url(#dotGridL)"/>
+  <rect width="1280" height="420" rx="18" fill="url(#glowEL)"/>
+  <rect width="1280" height="420" rx="18" fill="url(#glowCL)"/>
+  <rect x="0.75" y="0.75" width="1278.5" height="418.5" rx="17.25" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <rect x="68" y="46" width="388" height="30" rx="15" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <circle cx="88" cy="61" r="4" fill="#059669">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.1s" repeatCount="indefinite"/>
+  </circle>
+  <text x="102" y="65" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.2">AUTONOMOUS RUNTIME CONTROL PLANE  //  V2.0</text>
+
+  <g transform="translate(68, 108)">
+    <path d="M27 2L51 15.5V42.5L27 56L3 42.5V15.5L27 2Z" fill="#ECFDF5" stroke="#059669" stroke-width="2.2"/>
+    <path d="M27 12L41 20V36L27 44L13 36V20L27 12Z" fill="none" stroke="#059669" stroke-opacity="0.55" stroke-width="1.2"/>
+    <circle cx="27" cy="28" r="4.5" fill="#059669"/>
+  </g>
+  <text x="138" y="156" fill="#0F172A" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="72" font-weight="800" letter-spacing="-2.4">AEGIS<tspan fill="#059669">.RUN</tspan></text>
+
+  <rect x="68" y="180" width="540" height="2" fill="url(#ruleGradL)"/>
+
+  <text x="68" y="220" fill="#0F172A" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="600">L7 Runtime Governance, Containment &amp; eBPF Observability</text>
+  <text x="68" y="250" fill="#475569" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5">Sub-second anomaly isolation, deterministic Policy-as-Code compilation, and a 60fps</text>
+  <text x="68" y="272" fill="#475569" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5">zero-dependency kinetic interface built for production AI agent fleets.</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#334155">
+    <rect x="68" y="308" width="132" height="28" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="82" y="326">0 DEPENDENCIES</text>
+
+    <rect x="212" y="308" width="132" height="28" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="226" y="326">HOVER SCREENS</text>
+
+    <rect x="356" y="308" width="146" height="28" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="370" y="326">CIRCUIT BREAKER</text>
+
+    <rect x="514" y="308" width="128" height="28" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="528" y="326">PQC: ML-KEM</text>
+  </g>
+
+  <text x="68" y="376" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">EDGE TARGET: VERCEL STATIC  ·  A11Y: REDUCED-MOTION CONTRACT  ·  LICENSE: MIT</text>
+
+  <!-- Right Live Telemetry Panel -->
+  <rect x="742" y="40" width="474" height="340" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <rect x="742" y="40" width="474" height="36" rx="14" fill="#F8FAFC"/>
+  <rect x="742" y="64" width="474" height="12" fill="#F8FAFC"/>
+  <line x1="742" y1="76" x2="1216" y2="76" stroke="#E2E8F0" stroke-width="1"/>
+  <circle cx="764" cy="58" r="4" fill="#CBD5E1"/>
+  <circle cx="778" cy="58" r="4" fill="#CBD5E1"/>
+  <circle cx="792" cy="58" r="4" fill="#059669"/>
+  <text x="810" y="62" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">aegis://kernel-containment-mesh</text>
+  <rect x="1136" y="49" width="66" height="18" rx="4" fill="#DCFCE7"/>
+  <text x="1147" y="61.5" fill="#047857" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">ARMED</text>
+
+  <g transform="translate(848, 158)">
+    <circle cx="0" cy="0" r="62" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+    <circle cx="0" cy="0" r="42" fill="none" stroke="#CBD5E1" stroke-dasharray="3 3" stroke-width="1"/>
+    <circle cx="0" cy="0" r="22" fill="none" stroke="#CBD5E1" stroke-width="1"/>
+    <line x1="-62" y1="0" x2="62" y2="0" stroke="#E2E8F0" stroke-width="0.8"/>
+    <line x1="0" y1="-62" x2="0" y2="62" stroke="#E2E8F0" stroke-width="0.8"/>
+    <g>
+      <path d="M0 0 L0 -60 A60 60 0 0 1 52 -30 Z" fill="url(#sweepGradL)"/>
+      <line x1="0" y1="0" x2="0" y2="-60" stroke="#059669" stroke-width="1.5"/>
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="6s" repeatCount="indefinite"/>
+    </g>
+    <circle cx="-26" cy="-22" r="3.5" fill="#059669"/>
+    <circle cx="28" cy="-16" r="3.5" fill="#0284C7"/>
+    <circle cx="18" cy="30" r="3.5" fill="#059669"/>
+    <circle cx="-32" cy="18" r="3.5" fill="#D97706"/>
+    <circle cx="0" cy="0" r="4" fill="#0F172A"/>
+  </g>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+    <rect x="936" y="96" width="124" height="56" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="948" y="115" fill="#64748B" font-size="9.5">ACTIVE FLEET</text>
+    <text x="948" y="139" fill="#0F172A" font-size="19" font-weight="700">06 / 06</text>
+
+    <rect x="1072" y="96" width="124" height="56" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="1084" y="115" fill="#64748B" font-size="9.5">ISOLATION SLA</text>
+    <text x="1084" y="139" fill="#059669" font-size="19" font-weight="700">8.4 ms</text>
+
+    <rect x="936" y="164" width="124" height="56" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="948" y="183" fill="#64748B" font-size="9.5">POLICY ENGINE</text>
+    <text x="948" y="207" fill="#0284C7" font-size="15" font-weight="700">JSON / YAML</text>
+
+    <rect x="1072" y="164" width="124" height="56" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="1084" y="183" fill="#64748B" font-size="9.5">DRIFT DELTA</text>
+    <text x="1084" y="207" fill="#059669" font-size="17" font-weight="700">0.00%</text>
+  </g>
+
+  <rect x="766" y="240" width="430" height="92" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <line x1="766" y1="270" x2="1196" y2="270" stroke="#E2E8F0" stroke-dasharray="3 4" stroke-width="0.8"/>
+  <line x1="766" y1="302" x2="1196" y2="302" stroke="#E2E8F0" stroke-dasharray="3 4" stroke-width="0.8"/>
+  <text x="778" y="257" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">TOKEN VELOCITY &amp; SYSCALL GUARD TELEMETRY</text>
+  <path d="M778 318 L814 312 L850 304 L886 308 L922 284 L958 292 L994 274 L1030 282 L1066 266 L1102 272 L1138 258 L1182 264 L1182 328 L778 328 Z" fill="url(#areaFillL)"/>
+  <path d="M778 318 L814 312 L850 304 L886 308 L922 284 L958 292 L994 274 L1030 282 L1066 266 L1102 272 L1138 258 L1182 264" stroke="#059669" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="1182" cy="264" r="4" fill="#059669"/>
+
+  <text x="766" y="360" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">HOOK: ebpf_94a2c  ·  POLICY: aegis.policy.json  ·  STATUS: NOMINAL</text>
+</svg>

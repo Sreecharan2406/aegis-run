@@ -1,0 +1,87 @@
+<svg width="1280" height="300" viewBox="0 0 1280 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="pipeBg" x1="0" y1="0" x2="1280" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#05080F"/>
+      <stop offset="100%" stop-color="#0A1221"/>
+    </linearGradient>
+    <linearGradient id="conn1" x1="350" y1="0" x2="465" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="conn2" x1="815" y1="0" x2="930" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="300" rx="16" fill="url(#pipeBg)"/>
+  <rect x="0.75" y="0.75" width="1278.5" height="298.5" rx="15.25" stroke="#1E293B" stroke-width="1.5"/>
+
+  <text x="36" y="38" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.4">ZERO-DEPENDENCY RUNTIME &amp; KINETIC MOTION ARCHITECTURE</text>
+
+  <!-- Column 1: Signal Inputs -->
+  <rect x="36" y="60" width="310" height="212" rx="12" fill="#091120" stroke="#1E293B"/>
+  <text x="56" y="88" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700">01 / SIGNAL INPUTS</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#CBD5E1">
+    <rect x="56" y="102" width="270" height="32" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <text x="70" y="122">Pointer Coordinates (clientX, clientY)</text>
+    <rect x="56" y="142" width="270" height="32" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <text x="70" y="162">Anomaly Injectors (ANOM-01 .. ANOM-04)</text>
+    <rect x="56" y="182" width="270" height="32" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <text x="70" y="202">Policy-as-Code Guardrail Toggles</text>
+    <rect x="56" y="222" width="270" height="32" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <text x="70" y="242">prefers-reduced-motion + localStorage</text>
+  </g>
+
+  <!-- Connectors Left -> Center -->
+  <path id="p1" d="M346 118 C400 118, 412 118, 466 118" stroke="url(#conn1)" stroke-width="2" fill="none"/>
+  <path id="p2" d="M346 158 C400 158, 412 158, 466 158" stroke="url(#conn1)" stroke-width="2" fill="none"/>
+  <path id="p3" d="M346 198 C400 198, 412 198, 466 198" stroke="url(#conn1)" stroke-width="2" fill="none"/>
+  <path id="p4" d="M346 238 C400 238, 412 238, 466 238" stroke="#475569" stroke-dasharray="4 4" stroke-width="1.5" fill="none"/>
+  <circle r="3.5" fill="#38BDF8">
+    <animateMotion dur="2.2s" repeatCount="indefinite" path="M346 118 C400 118, 412 118, 466 118"/>
+  </circle>
+  <circle r="3.5" fill="#10B981">
+    <animateMotion dur="2.6s" repeatCount="indefinite" path="M346 158 C400 158, 412 158, 466 158"/>
+  </circle>
+
+  <!-- Column 2: Deterministic Core -->
+  <rect x="466" y="60" width="348" height="212" rx="12" fill="#07151B" stroke="#10B981" stroke-opacity="0.6"/>
+  <text x="486" y="88" fill="#10B981" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700">02 / DETERMINISTIC CLIENT CORE</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#ECFDF5">
+    <rect x="486" y="102" width="308" height="32" rx="6" fill="#0B2228" stroke="#10B981" stroke-opacity="0.35"/>
+    <text x="500" y="122">60fps rAF Spring Physics &amp; Lerp Engine</text>
+    <rect x="486" y="142" width="308" height="32" rx="6" fill="#0B2228" stroke="#10B981" stroke-opacity="0.35"/>
+    <text x="500" y="162">6-Agent Telemetry &amp; State Machine</text>
+    <rect x="486" y="182" width="308" height="32" rx="6" fill="#0B2228" stroke="#10B981" stroke-opacity="0.35"/>
+    <text x="500" y="202">Real-Time JSON / YAML Policy Compiler</text>
+    <rect x="486" y="222" width="308" height="32" rx="6" fill="#0B2228" stroke="#10B981" stroke-opacity="0.35"/>
+    <text x="500" y="242">Accessibility Short-Circuit Override</text>
+  </g>
+
+  <!-- Connectors Center -> Right -->
+  <path d="M814 118 C868 118, 880 118, 934 118" stroke="url(#conn2)" stroke-width="2" fill="none"/>
+  <path d="M814 158 C868 158, 880 158, 934 158" stroke="url(#conn2)" stroke-width="2" fill="none"/>
+  <path d="M814 198 C868 198, 880 198, 934 198" stroke="url(#conn2)" stroke-width="2" fill="none"/>
+  <path d="M814 238 C868 238, 880 238, 934 238" stroke="url(#conn2)" stroke-width="2" fill="none"/>
+  <circle r="3.5" fill="#818CF8">
+    <animateMotion dur="2.4s" repeatCount="indefinite" path="M814 118 C868 118, 880 118, 934 118"/>
+  </circle>
+  <circle r="3.5" fill="#10B981">
+    <animateMotion dur="2.0s" repeatCount="indefinite" path="M814 198 C868 198, 880 198, 934 198"/>
+  </circle>
+
+  <!-- Column 3: Rendered Surfaces & Artifacts -->
+  <rect x="934" y="60" width="310" height="212" rx="12" fill="#0E0E24" stroke="#818CF8" stroke-opacity="0.5"/>
+  <text x="954" y="88" fill="#A5B4FC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700">03 / GPU SURFACES &amp; ARTIFACTS</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#E0E7FF">
+    <rect x="954" y="102" width="270" height="32" rx="6" fill="#171738" stroke="#312E81"/>
+    <text x="968" y="122">Hover Screens &amp; 3D Spotlight Bento</text>
+    <rect x="954" y="142" width="270" height="32" rx="6" fill="#171738" stroke="#312E81"/>
+    <text x="968" y="162">Quarantine / Circuit Breaker Views</text>
+    <rect x="954" y="182" width="270" height="32" rx="6" fill="#171738" stroke="#312E81"/>
+    <text x="968" y="202">Portable aegis.policy.json Export</text>
+    <rect x="954" y="222" width="270" height="32" rx="6" fill="#171738" stroke="#312E81"/>
+    <text x="968" y="242">eBPF Trace Inspector &amp; Heatmap</text>
+  </g>
+</svg>

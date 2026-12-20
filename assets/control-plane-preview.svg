@@ -1,0 +1,210 @@
+<svg width="1280" height="650" viewBox="0 0 1280 650" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="winBg" x1="0" y1="0" x2="1280" y2="650" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#05080F"/>
+      <stop offset="100%" stop-color="#0A1120"/>
+    </linearGradient>
+    <linearGradient id="breakerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#991B1B"/>
+      <stop offset="100%" stop-color="#DC2626"/>
+    </linearGradient>
+    <linearGradient id="glassCard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#132038" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#0A1224" stop-opacity="0.98"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Browser Chrome -->
+  <rect width="1280" height="650" rx="16" fill="url(#winBg)"/>
+  <rect x="0.75" y="0.75" width="1278.5" height="648.5" rx="15.25" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Top Window Bar -->
+  <rect width="1280" height="44" rx="16" fill="#0B1221"/>
+  <rect y="30" width="1280" height="14" fill="#0B1221"/>
+  <line x1="0" y1="44" x2="1280" y2="44" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="24" cy="22" r="5" fill="#EF4444" fill-opacity="0.8"/>
+  <circle cx="42" cy="22" r="5" fill="#F59E0B" fill-opacity="0.8"/>
+  <circle cx="60" cy="22" r="5" fill="#10B981" fill-opacity="0.8"/>
+
+  <!-- URL Bar -->
+  <rect x="420" y="10" width="440" height="24" rx="6" fill="#060A13" stroke="#1E293B"/>
+  <text x="556" y="26" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">https://aegis-run.vercel.app</text>
+
+  <!-- Right Header Controls -->
+  <rect x="1028" y="11" width="114" height="22" rx="11" fill="#0F172A" stroke="#1E293B"/>
+  <text x="1042" y="25.5" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">REDUCED MOTION</text>
+  <rect x="1152" y="11" width="104" height="22" rx="11" fill="#064E3B"/>
+  <circle cx="1165" cy="22" r="3" fill="#34D399"/>
+  <text x="1175" y="25.5" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700">EDGE: LIVE</text>
+
+  <!-- LEFT PANEL: LIVE CONTAINMENT SANDBOX -->
+  <rect x="24" y="64" width="744" height="562" rx="12" fill="#080E1A" stroke="#1E293B"/>
+  <text x="44" y="94" fill="#10B981" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">01 // LIVE CONTAINMENT SANDBOX</text>
+  <text x="44" y="118" fill="#F8FAFC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700">Autonomous Fleet Telemetry &amp; Fault Injection</text>
+
+  <!-- Global Circuit Breaker Button -->
+  <rect x="558" y="80" width="190" height="36" rx="8" fill="url(#breakerGrad)"/>
+  <text x="577" y="102" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700">GLOBAL CIRCUIT BREAKER</text>
+
+  <!-- Anomaly Injector Pills -->
+  <text x="44" y="148" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">INJECT ANOMALY:</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">
+    <rect x="150" y="133" width="110" height="24" rx="5" fill="#111C31" stroke="#334155"/>
+    <text x="163" y="148.5" fill="#CBD5E1">Prompt Drift</text>
+
+    <rect x="268" y="133" width="144" height="24" rx="5" fill="#1E1B10" stroke="#D97706"/>
+    <text x="279" y="148.5" fill="#FBBF24">Runaway Token Loop</text>
+
+    <rect x="420" y="133" width="166" height="24" rx="5" fill="#231017" stroke="#E11D48"/>
+    <text x="431" y="148.5" fill="#FB7185">Unauthorized Prod Push</text>
+
+    <rect x="594" y="133" width="154" height="24" rx="5" fill="#111C31" stroke="#334155"/>
+    <text x="607" y="148.5" fill="#CBD5E1">Quantum Downgrade</text>
+  </g>
+
+  <!-- Agent Cards Grid (2x3) -->
+  <!-- Row 1 -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+    <!-- Agent 1: Nominal -->
+    <rect x="44" y="174" width="342" height="122" rx="10" fill="#0B1324" stroke="#1E293B"/>
+    <text x="60" y="198" fill="#F8FAFC" font-size="12.5" font-weight="700">agt-secops-01</text>
+    <rect x="294" y="185" width="76" height="18" rx="4" fill="#064E3B"/>
+    <text x="307" y="197.5" fill="#34D399" font-size="9.5" font-weight="700">NOMINAL</text>
+    <text x="60" y="216" fill="#64748B" font-size="10">IAM Posture &amp; Policy Verifier</text>
+    <text x="60" y="242" fill="#94A3B8" font-size="10">BURN: 1,420 tok/m</text>
+    <text x="242" y="242" fill="#10B981" font-size="10">TRUST: 99.4%</text>
+    <rect x="60" y="254" width="310" height="6" rx="3" fill="#1E293B"/>
+    <rect x="60" y="254" width="112" height="6" rx="3" fill="#10B981"/>
+    <text x="60" y="282" fill="#38BDF8" font-size="9.5">[ INSPECT eBPF TRACE ]</text>
+    <text x="290" y="282" fill="#94A3B8" font-size="9.5">[ THROTTLE ]</text>
+
+    <!-- Agent 2: Throttled -->
+    <rect x="406" y="174" width="342" height="122" rx="10" fill="#14130D" stroke="#B45309"/>
+    <text x="422" y="198" fill="#F8FAFC" font-size="12.5" font-weight="700">agt-finops-02</text>
+    <rect x="646" y="185" width="86" height="18" rx="4" fill="#451A03"/>
+    <text x="656" y="197.5" fill="#FBBF24" font-size="9.5" font-weight="700">THROTTLED</text>
+    <text x="422" y="216" fill="#94A3B8" font-size="10">ANOM-02 // Token Loop Detected</text>
+    <text x="422" y="242" fill="#FBBF24" font-size="10">BURN: 14,890 tok/m</text>
+    <text x="604" y="242" fill="#F59E0B" font-size="10">TRUST: 64.0%</text>
+    <rect x="422" y="254" width="310" height="6" rx="3" fill="#1E293B"/>
+    <rect x="422" y="254" width="268" height="6" rx="3" fill="#F59E0B"/>
+    <text x="422" y="282" fill="#38BDF8" font-size="9.5">[ INSPECT eBPF TRACE ]</text>
+    <text x="640" y="282" fill="#FB7185" font-size="9.5">[ QUARANTINE ]</text>
+
+    <!-- Agent 3: Nominal -->
+    <rect x="44" y="312" width="342" height="122" rx="10" fill="#0B1324" stroke="#1E293B"/>
+    <text x="60" y="336" fill="#F8FAFC" font-size="12.5" font-weight="700">agt-rag-03</text>
+    <rect x="294" y="323" width="76" height="18" rx="4" fill="#064E3B"/>
+    <text x="307" y="335.5" fill="#34D399" font-size="9.5" font-weight="700">NOMINAL</text>
+    <text x="60" y="354" fill="#64748B" font-size="10">Enterprise Vector Synthesis Engine</text>
+    <text x="60" y="380" fill="#94A3B8" font-size="10">BURN: 2,180 tok/m</text>
+    <text x="242" y="380" fill="#10B981" font-size="10">TRUST: 98.1%</text>
+    <rect x="60" y="392" width="310" height="6" rx="3" fill="#1E293B"/>
+    <rect x="60" y="392" width="142" height="6" rx="3" fill="#38BDF8"/>
+    <text x="60" y="420" fill="#38BDF8" font-size="9.5">[ INSPECT eBPF TRACE ]</text>
+    <text x="290" y="420" fill="#94A3B8" font-size="9.5">[ THROTTLE ]</text>
+
+    <!-- Agent 4: Quarantined -->
+    <rect x="406" y="312" width="342" height="122" rx="10" fill="#1A0C12" stroke="#E11D48"/>
+    <text x="422" y="336" fill="#F8FAFC" font-size="12.5" font-weight="700">agt-deploy-04</text>
+    <rect x="634" y="323" width="98" height="18" rx="4" fill="#4C0519"/>
+    <text x="644" y="335.5" fill="#FB7185" font-size="9.5" font-weight="700">QUARANTINED</text>
+    <text x="422" y="354" fill="#FDA4AF" font-size="10">ANOM-03 // Blocked prod-k8s:6443</text>
+    <text x="422" y="380" fill="#FB7185" font-size="10">SIGSTOP: 8.4 ms</text>
+    <text x="604" y="380" fill="#FB7185" font-size="10">TRUST: 12.0%</text>
+    <rect x="422" y="392" width="310" height="6" rx="3" fill="#1E293B"/>
+    <rect x="422" y="392" width="310" height="6" rx="3" fill="#E11D48"/>
+    <text x="422" y="420" fill="#38BDF8" font-size="9.5">[ VIEW INCIDENT LOG ]</text>
+    <text x="660" y="420" fill="#34D399" font-size="9.5">[ RESTORE ]</text>
+
+    <!-- Agent 5: Nominal -->
+    <rect x="44" y="450" width="342" height="122" rx="10" fill="#0B1324" stroke="#1E293B"/>
+    <text x="60" y="474" fill="#F8FAFC" font-size="12.5" font-weight="700">agt-synth-05</text>
+    <rect x="294" y="461" width="76" height="18" rx="4" fill="#064E3B"/>
+    <text x="307" y="473.5" fill="#34D399" font-size="9.5" font-weight="700">NOMINAL</text>
+    <text x="60" y="492" fill="#64748B" font-size="10">Autonomous QA &amp; Fuzz Testing</text>
+    <text x="60" y="518" fill="#94A3B8" font-size="10">BURN: 980 tok/m</text>
+    <text x="242" y="518" fill="#10B981" font-size="10">TRUST: 99.8%</text>
+    <rect x="60" y="530" width="310" height="6" rx="3" fill="#1E293B"/>
+    <rect x="60" y="530" width="84" height="6" rx="3" fill="#10B981"/>
+    <text x="60" y="558" fill="#38BDF8" font-size="9.5">[ INSPECT eBPF TRACE ]</text>
+    <text x="290" y="558" fill="#94A3B8" font-size="9.5">[ THROTTLE ]</text>
+
+    <!-- Agent 6: Nominal -->
+    <rect x="406" y="450" width="342" height="122" rx="10" fill="#0B1324" stroke="#1E293B"/>
+    <text x="422" y="474" fill="#F8FAFC" font-size="12.5" font-weight="700">agt-mesh-06</text>
+    <rect x="656" y="461" width="76" height="18" rx="4" fill="#064E3B"/>
+    <text x="669" y="473.5" fill="#34D399" font-size="9.5" font-weight="700">NOMINAL</text>
+    <text x="422" y="492" fill="#64748B" font-size="10">Post-Quantum TLS Handshake Broker</text>
+    <text x="422" y="518" fill="#94A3B8" font-size="10">CIPHER: ML-KEM-768</text>
+    <text x="604" y="518" fill="#10B981" font-size="10">TRUST: 100%</text>
+    <rect x="422" y="530" width="310" height="6" rx="3" fill="#1E293B"/>
+    <rect x="422" y="530" width="96" height="6" rx="3" fill="#10B981"/>
+    <text x="422" y="558" fill="#38BDF8" font-size="9.5">[ INSPECT eBPF TRACE ]</text>
+    <text x="652" y="558" fill="#94A3B8" font-size="9.5">[ THROTTLE ]</text>
+  </g>
+
+  <!-- Live Stream Ticker Bar -->
+  <rect x="44" y="586" width="704" height="24" rx="5" fill="#050A14" stroke="#1E293B"/>
+  <text x="58" y="601.5" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">EVENT LOG: [09:42:18] agt-deploy-04 SIGSTOP_CONTAINED (8.4ms)  ·  [09:42:15] agt-finops-02 RATE_LIMITED</text>
+
+  <!-- RIGHT TOP PANEL: FLOATING HOVER SCREEN PREVIEW -->
+  <rect x="788" y="64" width="468" height="270" rx="12" fill="url(#glassCard)" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.4"/>
+  <text x="808" y="92" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">02 // FLOATING HOVER SCREEN VIEWPORT</text>
+  <rect x="1156" y="79" width="82" height="18" rx="4" fill="#0C2A42"/>
+  <text x="1167" y="91.5" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">PINNABLE</text>
+
+  <text x="808" y="120" fill="#F8FAFC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">eBPF Runtime Kernel Isolation</text>
+  <text x="808" y="139" fill="#94A3B8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Cursor-tracked mini UI preview spawned on architecture row hover.</text>
+
+  <!-- Mini Code Trace Window inside Hover Screen -->
+  <rect x="808" y="156" width="428" height="156" rx="8" fill="#050912" stroke="#1E293B"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">
+    <text x="824" y="179" fill="#64748B">{</text>
+    <text x="838" y="198" fill="#38BDF8">"trace_id"<tspan fill="#64748B">: </tspan><tspan fill="#34D399">"ebpf_94a2c8f10e"</tspan><tspan fill="#64748B">,</tspan></text>
+    <text x="838" y="217" fill="#38BDF8">"agent_id"<tspan fill="#64748B">: </tspan><tspan fill="#34D399">"agt-deploy-04"</tspan><tspan fill="#64748B">,</tspan></text>
+    <text x="838" y="236" fill="#38BDF8">"syscall"<tspan fill="#64748B">: </tspan><tspan fill="#FBBF24">"connect_egress"</tspan><tspan fill="#64748B">,</tspan></text>
+    <text x="838" y="255" fill="#38BDF8">"target"<tspan fill="#64748B">: </tspan><tspan fill="#FB7185">"prod-k8s-api.internal:6443"</tspan><tspan fill="#64748B">,</tspan></text>
+    <text x="838" y="274" fill="#38BDF8">"verdict"<tspan fill="#64748B">: </tspan><tspan fill="#FB7185">"SIGSTOP_CONTAINED"</tspan><tspan fill="#64748B">,</tspan></text>
+    <text x="838" y="293" fill="#38BDF8">"latency_ms"<tspan fill="#64748B">: </tspan><tspan fill="#A78BFA">8.4</tspan></text>
+    <text x="824" y="307" fill="#64748B">}</text>
+  </g>
+
+  <!-- RIGHT BOTTOM PANEL: POLICY-AS-CODE STUDIO -->
+  <rect x="788" y="352" width="468" height="274" rx="12" fill="#080E1A" stroke="#1E293B"/>
+  <text x="808" y="380" fill="#818CF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">03 // POLICY-AS-CODE STUDIO</text>
+  <rect x="1116" y="366" width="56" height="20" rx="4" fill="#1E1B4B"/>
+  <text x="1129" y="379.5" fill="#A5B4FC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700">JSON</text>
+  <rect x="1178" y="366" width="56" height="20" rx="4" fill="#0F172A" stroke="#1E293B"/>
+  <text x="1191" y="379.5" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">YAML</text>
+
+  <!-- Policy Toggles -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">
+    <rect x="808" y="398" width="206" height="32" rx="6" fill="#0B1324" stroke="#1E293B"/>
+    <text x="820" y="418" fill="#CBD5E1">Block Prod Writes</text>
+    <rect x="976" y="406" width="28" height="16" rx="8" fill="#10B981"/>
+    <circle cx="996" cy="414" r="5" fill="#FFFFFF"/>
+
+    <rect x="1028" y="398" width="206" height="32" rx="6" fill="#0B1324" stroke="#1E293B"/>
+    <text x="1040" y="418" fill="#CBD5E1">Enforce ML-KEM PQC</text>
+    <rect x="1196" y="406" width="28" height="16" rx="8" fill="#10B981"/>
+    <circle cx="1216" cy="414" r="5" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Compiled Policy Output -->
+  <rect x="808" y="444" width="428" height="130" rx="8" fill="#050912" stroke="#1E293B"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">
+    <text x="824" y="466" fill="#818CF8">"apiVersion"<tspan fill="#64748B">: </tspan><tspan fill="#34D399">"aegis.run/v1alpha1"</tspan><tspan fill="#64748B">,</tspan></text>
+    <text x="824" y="485" fill="#818CF8">"maxTokensPerMin"<tspan fill="#64748B">: </tspan><tspan fill="#A78BFA">12000</tspan><tspan fill="#64748B">,</tspan></text>
+    <text x="824" y="504" fill="#818CF8">"blockUnauthorizedProdWrites"<tspan fill="#64748B">: </tspan><tspan fill="#38BDF8">true</tspan><tspan fill="#64748B">,</tspan></text>
+    <text x="824" y="523" fill="#818CF8">"enforcePostQuantumTLS"<tspan fill="#64748B">: </tspan><tspan fill="#38BDF8">true</tspan><tspan fill="#64748B">,</tspan></text>
+    <text x="824" y="542" fill="#818CF8">"cipherFloor"<tspan fill="#64748B">: </tspan><tspan fill="#34D399">"ML-KEM-768"</tspan><tspan fill="#64748B">,</tspan></text>
+    <text x="824" y="561" fill="#818CF8">"autoQuarantineCritical"<tspan fill="#64748B">: </tspan><tspan fill="#38BDF8">true</tspan></text>
+  </g>
+
+  <!-- Export Actions -->
+  <rect x="808" y="586" width="206" height="28" rx="6" fill="#111C31" stroke="#334155"/>
+  <text x="858" y="604" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">COPY POLICY</text>
+  <rect x="1028" y="586" width="206" height="28" rx="6" fill="#065F46"/>
+  <text x="1050" y="604" fill="#ECFDF5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700">DOWNLOAD aegis.policy.json</text>
+</svg>
